@@ -1,5 +1,5 @@
--Algunas de las utilidades que nos hubiese gustado es usar la base de datos H2, además de poder convertir de base de datos SQL a H2
+* Algunas de las utilidades que nos hubiese gustado es usar la base de datos H2, además de poder convertir de base de datos SQL a H2
 
--Otra de ella sería la de implementar imaginas en la pre visualización de los libros y que cada personaje tuviera su propia foto
+* Otra de ella sería la de implementar imaginas en la pre visualización de los libros y que cada personaje tuviera su propia foto
 
--Y por último la función de poder exportar nuestros libros a pdf o a Word para tenerlos en formatos diferentes además de tener la opción de que el usuario pudiera subirlo a su propia nube 
+* Y por último la función de poder exportar nuestros libros a pdf o a Word para tenerlos en formatos diferentes además de tener la opción de que el usuario pudiera subirlo a su propia nube 

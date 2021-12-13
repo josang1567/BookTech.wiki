@@ -1,6 +1,7 @@
 - Uno de los primeros problemas con los que nos topamos fue la división de tareas a la hora de empezar con nuestro proyecto.
 
 - Luego otro problema a enfrentar fue la nueva metodología que hemos aprendido con GitHub usando ramas en nuestro proyecto.
+!https://cdn.discordapp.com/attachments/913724166077825058/919920284356706345/branch.JPG!
 
 - Además, tuvimos un problema a la hora de hacer la conexión a la base de datos ya que nos salía un error.
 

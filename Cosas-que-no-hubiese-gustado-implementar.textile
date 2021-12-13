@@ -1,5 +1,6 @@
 * Algunas de las utilidades que nos hubiese gustado es usar la base de datos H2, además de poder convertir de base de datos SQL a H2
-
+!https://cdn.discordapp.com/attachments/913724166077825058/920066549547683900/h2.jpg!!https://cdn.discordapp.com/attachments/913724166077825058/920066775339655208/images.png!
 * Otra de ella sería la de implementar imaginas en la pre visualización de los libros y que cada personaje tuviera su propia foto
 
 * Y por último la función de poder exportar nuestros libros a pdf o a Word para tenerlos en formatos diferentes además de tener la opción de que el usuario pudiera subirlo a su propia nube 
+!https://cdn.discordapp.com/attachments/913724166077825058/920067392342749264/descarga.png!

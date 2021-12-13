@@ -3,3 +3,4 @@ tareas que asociábamos a nuestra rama en la cual íbamos a realizar nuestro pro
 La metodología era la siguiente:
 # Creábamos el Issues y lo arrastrábamos a in progress
 # Una vez realizado este pasaba a finalizado
+!https://cdn.discordapp.com/attachments/913724166077825058/919914155702640690/Captura.JPG!

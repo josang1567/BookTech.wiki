@@ -4,3 +4,6 @@ La metodología era la siguiente:
 # Creábamos el Issues y lo arrastrábamos a in progress
 # Una vez realizado este pasaba a finalizado
 !https://cdn.discordapp.com/attachments/913724166077825058/919914155702640690/Captura.JPG!
+Luego de esto repetíamos el mismo procedimiento, pero con una nueva tarea.
+Aparte cada día en la clase realizábamos una breve charla para organizar el trabajo realizado y
+como solucionar algunos problemas encontrados en general.
